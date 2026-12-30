@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account: Freewheel Lane</title>
+  <meta name="description" content="Update your details and password.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">Freewheel Lane</a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" class="menu" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services and contact</a></li>
+      <li><a href="bicycles.html">Bicycles</a></li>
+    </ul>
+    <div class="account" id="account"></div>
+    <button class="theme-button theme-switch" type="button">Dark mode</button>
+  </nav>
+</header>
+
+<main>
+<section class="page-head">
+  <h1>Your account</h1>
+  <p class="lead" id="who"></p>
+</section>
+<section class="plain two-forms">
+  <form id="details-form" class="stack">
+    <h2>Your details</h2>
+    <div class="field"><label for="name">Full name</label><input id="name" type="text" autocomplete="name" required minlength="2" maxlength="60"></div>
+    <div class="field"><label for="phone">Mobile number</label><input id="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10 digits" maxlength="14"></div>
+    <div class="field"><label for="address">Address</label><textarea id="address" rows="2" autocomplete="street-address" maxlength="200"></textarea></div>
+    <div class="field-pair">
+      <div class="field"><label for="city">City</label><input id="city" type="text" autocomplete="address-level2" maxlength="60"></div>
+      <div class="field"><label for="pin">PIN code</label><input id="pin" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="6 digits" maxlength="7"></div>
+    </div>
+    <div class="field-pair" id="bike">
+      <div class="field"><label for="bikeType">Bicycle type</label><select id="bikeType"><option value="">Choose a type</option></select></div>
+      <div class="field"><label for="bikeModel">Bicycle brand and model</label><input id="bikeModel" type="text" autocomplete="off" maxlength="60"></div>
+    </div>
+    <p class="small">Only your name is required. We fill your name and mobile number into new bookings.</p>
+    <p class="error" role="alert"></p>
+    <p class="done" role="status"></p>
+    <button class="button" type="submit" disabled>Save details</button>
+  </form>
+  <form id="password-form" class="stack">
+    <h2>Change password</h2>
+    <div class="field"><label for="current">Current password</label><input id="current" type="password" autocomplete="current-password" required></div>
+    <div class="field"><label for="password">New password (at least 8 characters)</label><input id="password" type="password" autocomplete="new-password" required minlength="8" maxlength="100"></div>
+    <p class="error" role="alert"></p>
+    <p class="done" role="status"></p>
+    <button class="button" type="submit">Change password</button>
+  </form>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p class="logo">Freewheel Lane</p>
+  <p>Bicycle repairs, Tuesday to Sunday, 9 am to 7 pm.</p>
+  <p class="small">A fictional workshop, made for the Synent Technologies web development internship, Task 7. <a href="admin-login.html">Admin login</a></p>
+</footer>
+<script src="js/shop.js"></script>
+<script src="js/header.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>

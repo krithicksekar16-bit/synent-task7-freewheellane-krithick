@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480"><title>City bicycle</title><rect width="640" height="480" fill="#dfeee6"/><path d="M0 425H640V480H0z" fill="#10265f" opacity=".08"/><g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0)"><ellipse cx="320" cy="430" rx="247" ry="9" fill="#10265f" opacity=".16" stroke="none"/>
+<path d="M173.6 330.5L246.0 333.0M172.3 338.3L241.1 360.7M173.2 336.7L227.0 385.1M167.2 341.7L205.5 403.1M169.0 341.1L179.1 412.8M161.0 341.1L150.9 412.8M162.8 341.7L124.5 403.1M156.8 336.7L103.0 385.1M157.7 338.3L88.9 360.7M156.4 330.5L84.0 333.0M156.0 332.4L88.9 305.3M160.0 325.5L103.0 280.9M158.5 326.8L124.5 262.9M165.9 324.1L150.9 253.2M164.1 324.1L179.1 253.2M171.5 326.8L205.5 262.9M170.0 325.5L227.0 280.9M174.0 332.4L241.1 305.3" stroke="#8b96aa" stroke-width="1.3" /><circle cx="165" cy="333" r="80" stroke="#cfd6e2" stroke-width="5" /><circle cx="165" cy="333" r="86.5" stroke="#1b2438" stroke-width="11" /><circle cx="165" cy="333" r="8" stroke="#1b2438" stroke-width="4" fill="#cfd6e2"/>
+<path d="M483.6 330.5L556.0 333.0M482.3 338.3L551.1 360.7M483.2 336.7L537.0 385.1M477.2 341.7L515.5 403.1M479.0 341.1L489.1 412.8M471.0 341.1L460.9 412.8M472.8 341.7L434.5 403.1M466.8 336.7L413.0 385.1M467.7 338.3L398.9 360.7M466.4 330.5L394.0 333.0M466.0 332.4L398.9 305.3M470.0 325.5L413.0 280.9M468.5 326.8L434.5 262.9M475.9 324.1L460.9 253.2M474.1 324.1L489.1 253.2M481.5 326.8L515.5 262.9M480.0 325.5L537.0 280.9M484.0 332.4L551.1 305.3" stroke="#8b96aa" stroke-width="1.3" /><circle cx="475" cy="333" r="80" stroke="#cfd6e2" stroke-width="5" /><circle cx="475" cy="333" r="86.5" stroke="#1b2438" stroke-width="11" /><circle cx="475" cy="333" r="8" stroke="#1b2438" stroke-width="4" fill="#cfd6e2"/>
+<path d="M66.18547046322465 353.8970991390134A101 101 0 0 1 242.24906091573334 267.9340135889932" stroke="#2f7d5b" stroke-width="7" />
+<path d="M381.6454597581212 294.45223980271453A101 101 0 0 1 548.9005757562559 264.15448523764326" stroke="#2f7d5b" stroke-width="7" />
+<path d="M103 219H258M165 333L125 219M165 333L187 219" stroke="#1b2438" stroke-width="6" />
+<path d="M165 322L298 320M165 344L298 370" stroke="#1b2438" stroke-width="3" stroke-dasharray="5 2" stroke-linecap="butt"/>
+<circle cx="165" cy="333" r="13" stroke="#8b96aa" stroke-width="5" />
+<path d="M298 345 L278 307" stroke="#8b96aa" stroke-width="7" />
+<path d="M262 305h32" stroke="#1b2438" stroke-width="8" />
+<path d="M432 222Q444.9 294.15 475 333" stroke="#2f7d5b" stroke-width="11" />
+<path d="M262 212 L252 172" stroke="#8b96aa" stroke-width="8" />
+<path d="M278.2 271.85 L165 333 L298 345" stroke="#2f7d5b" stroke-width="8" />
+<path d="M298 345Q345 330 432 222M280 280Q350 268 422 184" stroke="#2f7d5b" stroke-width="13" />
+<path d="M262 212 L298 345" stroke="#2f7d5b" stroke-width="13" />
+<path d="M420 176 L432 222" stroke="#2f7d5b" stroke-width="16" />
+<path d="M185 329L302 341" stroke="#2f7d5b" stroke-width="32" />
+<circle cx="298" cy="345" r="7" stroke="#cfd6e2" stroke-width="4" />
+<path d="M298 345 L318 385" stroke="#8b96aa" stroke-width="8" />
+<path d="M302 387h34" stroke="#1b2438" stroke-width="9" />
+<circle cx="298" cy="345" r="5" stroke="#1b2438" stroke-width="3" fill="#cfd6e2"/>
+<path d="M208 165Q208 153.3 232.2 159L289.4 162Q300.4 167 287.2 170L250 175Q230 186.3 212.4 177Z" fill="#8a5a2b" stroke="none"/>
+<path d="M420 176 L412 140" stroke="#8b96aa" stroke-width="9" />
+<path d="M412 140q26 -26 4 -34q-24 -6 -46 6" stroke="#8b96aa" stroke-width="8" /><path d="M372 111l-24 11" stroke="#8a5a2b" stroke-width="12" />
+<path d="M434 136h80l-10 62h-60z" fill="#d9a05b" stroke="#a87436" stroke-width="5"/>
+<path d="M438 156h72M441 176h65M461 136l3 62M488 136l-3 62" stroke="#a87436" stroke-width="3" /></g></svg>

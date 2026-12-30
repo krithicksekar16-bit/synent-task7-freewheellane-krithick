@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My orders: Freewheel Lane</title>
+  <meta name="description" content="See or cancel your bicycle orders.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">Freewheel Lane</a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" class="menu" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services and contact</a></li>
+      <li><a href="bicycles.html">Bicycles</a></li>
+    </ul>
+    <div class="account" id="account"></div>
+    <button class="theme-button theme-switch" type="button">Dark mode</button>
+  </nav>
+</header>
+
+<main>
+<section class="page-head">
+  <h1>My orders</h1>
+  <p class="lead">You can cancel an order until the shop confirms it.</p>
+</section>
+
+<section class="plain">
+  <p id="message" role="status" tabindex="-1"></p>
+  <ul class="bookings" id="orders"></ul>
+  <div id="none" hidden>
+    <h2>No orders yet</h2>
+    <p>When you order a bicycle, it will show up here.</p>
+    <a class="button" href="bicycles.html">See bicycles for sale</a>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p class="logo">Freewheel Lane</p>
+  <p>Bicycle repairs, Tuesday to Sunday, 9 am to 7 pm.</p>
+  <p class="small">A fictional workshop, made for the Synent Technologies web development internship, Task 7. <a href="admin-login.html">Admin login</a></p>
+</footer>
+<script src="js/shop.js"></script>
+<script src="js/header.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/orders.js"></script>
+</body>
+</html>

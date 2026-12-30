@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bicycles for sale: Freewheel Lane</title>
+  <meta name="description" content="Choose a bicycle and order it for pickup or delivery.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">Freewheel Lane</a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" class="menu" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services and contact</a></li>
+      <li><a href="bicycles.html" aria-current="page">Bicycles</a></li>
+    </ul>
+    <div class="account" id="account"></div>
+    <button class="theme-button theme-switch" type="button">Dark mode</button>
+  </nav>
+</header>
+
+<main>
+<section class="page-head">
+  <h1>Bicycles for sale</h1>
+  <p class="lead">Choose one, then collect it from the workshop or have it delivered. You pay when you get it.</p>
+</section>
+
+<section class="plain">
+  <div class="tools">
+    <div class="field"><label for="search">Search bicycles</label><input type="search" id="search" placeholder="Try “gears”"></div>
+    <div class="field"><label for="type">Type</label><select id="type"><option value="">All types</option></select></div>
+  </div>
+  <p id="message" class="message" role="status"></p>
+  <ul class="bikes" id="bikes"></ul>
+  <p id="no-match" hidden>No bicycle matches. Try another word or show all types.</p>
+</section>
+
+<section class="band" id="order" tabindex="-1" hidden>
+  <div id="blocked" hidden>
+    <h2 id="blocked-title"></h2>
+    <p class="lead" id="blocked-text"></p>
+    <a class="button" id="blocked-link" href="login.html"></a>
+  </div>
+  <form id="order-form" class="stack" hidden>
+    <h2>Order <span id="order-name"></span></h2>
+    <div class="field"><label for="quantity">How many?</label><select id="quantity"></select></div>
+    <fieldset class="field"><legend>How do you want to get it?</legend>
+      <div class="slots">
+        <label><input type="radio" name="method" value="pickup" checked><span>Collect it</span></label>
+        <label><input type="radio" name="method" value="delivery"><span>Deliver it</span></label>
+      </div>
+    </fieldset>
+    <div class="field"><label for="name">Your name</label><input id="name" type="text" autocomplete="name" required minlength="2" maxlength="60"></div>
+    <div class="field"><label for="phone">Mobile number</label><input id="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10 digits" required maxlength="14"></div>
+    <div class="field" id="address-field" hidden><label for="address">Delivery address</label><textarea id="address" rows="3" maxlength="300"></textarea></div>
+    <p class="order-total" role="status">Total: <strong id="order-total"></strong></p>
+    <p class="error" role="alert"></p>
+    <button class="button" type="submit">Place order</button>
+  </form>
+  <div id="placed" hidden>
+    <h2>Thank you, your order is placed</h2>
+    <p class="lead" id="placed-text"></p>
+    <p>This is a demo site for a made-up workshop, so no real bicycle will be sold.</p>
+    <a class="button" href="orders.html">See my orders</a>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p class="logo">Freewheel Lane</p>
+  <p>Bicycle repairs, Tuesday to Sunday, 9 am to 7 pm.</p>
+  <p class="small">A fictional workshop, made for the Synent Technologies web development internship, Task 7. <a href="admin-login.html">Admin login</a></p>
+</footer>
+<script src="js/shop.js"></script>
+<script src="js/header.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/bicycles.js"></script>
+</body>
+</html>

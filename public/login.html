@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in: Freewheel Lane</title>
+  <meta name="description" content="Log in or create an account to book a bicycle repair.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">Freewheel Lane</a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" class="menu" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services and contact</a></li>
+      <li><a href="bicycles.html">Bicycles</a></li>
+    </ul>
+    <div class="account" id="account"></div>
+    <button class="theme-button theme-switch" type="button">Dark mode</button>
+  </nav>
+</header>
+
+<main>
+<section class="page-head">
+  <h1>Welcome to Freewheel Lane</h1>
+  <p class="lead">Log in to book a repair and manage your visits. Workshop staff use the admin login.</p>
+  <nav class="login-switch" aria-label="Choose your login">
+    <a href="login.html" aria-current="page">User login</a>
+    <a href="admin-login.html">Admin login</a>
+  </nav>
+</section>
+<section class="plain two-forms">
+  <form id="login" class="stack" data-area="user">
+    <h2>Log in</h2>
+    <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="username" required></div>
+    <div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required></div>
+    <p class="error" role="alert"></p>
+    <button class="button" type="submit">Log in</button>
+  </form>
+  <form id="register" class="stack">
+    <h2>Create an account</h2>
+    <div class="field"><label for="new-name">Your name</label><input id="new-name" type="text" autocomplete="name" required minlength="2" maxlength="60"></div>
+    <div class="field"><label for="new-email">Email</label><input id="new-email" type="email" autocomplete="email" required></div>
+    <div class="field"><label for="new-password">Password (at least 8 characters)</label><input id="new-password" type="password" autocomplete="new-password" required minlength="8" maxlength="100"></div>
+    <p class="error" role="alert"></p>
+    <button class="button" type="submit">Create account</button>
+  </form>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p class="logo">Freewheel Lane</p>
+  <p>Bicycle repairs, Tuesday to Sunday, 9 am to 7 pm.</p>
+  <p class="small">A fictional workshop, made for the Synent Technologies web development internship, Task 7. <a href="admin-login.html">Admin login</a></p>
+</footer>
+<script src="js/shop.js"></script>
+<script src="js/header.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin login: Freewheel Lane</title>
+  <meta name="description" content="Login for workshop admins.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">Freewheel Lane</a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" class="menu" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services and contact</a></li>
+      <li><a href="bicycles.html">Bicycles</a></li>
+    </ul>
+    <div class="account" id="account"></div>
+    <button class="theme-button theme-switch" type="button">Dark mode</button>
+  </nav>
+</header>
+
+<main>
+<section class="page-head">
+  <h1>Admin login</h1>
+  <p class="lead">For workshop staff. Customers use the user login.</p>
+  <nav class="login-switch" aria-label="Choose your login">
+    <a href="login.html">User login</a>
+    <a href="admin-login.html" aria-current="page">Admin login</a>
+  </nav>
+</section>
+<section class="plain two-forms">
+  <form id="login" class="stack" data-area="admin">
+    <h2>Log in</h2>
+    <div class="field"><label for="email">Admin email</label><input id="email" type="email" autocomplete="username" required></div>
+    <div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required></div>
+    <p class="error" role="alert"></p>
+    <button class="button" type="submit">Log in as admin</button>
+  </form>
+  <form id="register-admin" class="stack">
+    <h2>Create an admin account</h2>
+    <div class="field"><label for="new-name">Name</label><input id="new-name" type="text" autocomplete="name" required minlength="2" maxlength="60"></div>
+    <div class="field"><label for="new-email">Email</label><input id="new-email" type="email" autocomplete="email" required></div>
+    <div class="field"><label for="new-password">Password (at least 8 characters)</label><input id="new-password" type="password" autocomplete="new-password" required minlength="8" maxlength="100"></div>
+    <div class="field"><label for="new-key">Admin key</label><input id="new-key" type="password" autocomplete="off" required maxlength="100"></div>
+    <p class="small">The workshop owner has the admin key. Without it, an admin account cannot be made.</p>
+    <p class="error" role="alert"></p>
+    <button class="button" type="submit">Create admin account</button>
+  </form>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p class="logo">Freewheel Lane</p>
+  <p>Bicycle repairs, Tuesday to Sunday, 9 am to 7 pm.</p>
+  <p class="small">A fictional workshop, made for the Synent Technologies web development internship, Task 7. <a href="admin-login.html">Admin login</a></p>
+</footer>
+<script src="js/shop.js"></script>
+<script src="js/header.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

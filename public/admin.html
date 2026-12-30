@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard: Freewheel Lane</title>
+  <meta name="description" content="Manage bookings, bicycle orders, stock, people and roles.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">Freewheel Lane</a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" class="menu" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services and contact</a></li>
+      <li><a href="bicycles.html">Bicycles</a></li>
+    </ul>
+    <div class="account" id="account"></div>
+    <button class="theme-button theme-switch" type="button">Dark mode</button>
+  </nav>
+</header>
+
+<main>
+<section class="page-head">
+  <h1>Dashboard</h1>
+  <p class="lead" id="summary" role="status">Loading…</p>
+</section>
+<section class="plain">
+  <h2>Bookings</h2>
+  <div class="tools">
+    <div class="field"><label for="find">Search by name, mobile or booking number</label><input type="search" id="find"></div>
+    <div class="field"><label for="status">Show</label><select id="status"><option value="">All</option></select></div>
+  </div>
+  <p class="message" id="booking-message" role="status"></p>
+  <ul class="bookings" id="bookings"></ul>
+  <p id="no-bookings" hidden>No bookings match.</p>
+</section>
+<section class="band">
+  <h2>Bicycle orders</h2>
+  <p class="message" id="order-message" role="status"></p>
+  <ul class="bookings" id="orders"></ul>
+  <p id="no-orders" hidden>No orders yet.</p>
+</section>
+<section class="plain">
+  <h2>Bicycles for sale</h2>
+  <p class="message" id="bike-message" role="status"></p>
+  <ul class="bookings" id="bikes"></ul>
+  <form id="bike-form" class="stack">
+    <h3 id="bike-heading">Add a bicycle</h3>
+    <div class="field"><label for="bike-name">Name</label><input id="bike-name" type="text" autocomplete="off" required minlength="2" maxlength="60"></div>
+    <div class="field"><label for="bike-type">Type</label><select id="bike-type"></select></div>
+    <div class="field-pair">
+      <div class="field"><label for="bike-price">Price (₹)</label><input id="bike-price" type="number" required min="1" max="1000000" step="1"></div>
+      <div class="field"><label for="bike-stock">Number in stock</label><input id="bike-stock" type="number" required min="0" max="999" step="1"></div>
+    </div>
+    <div class="field"><label for="bike-text">Short description</label><textarea id="bike-text" rows="3" maxlength="300"></textarea></div>
+    <fieldset class="field"><legend>Details (optional)</legend><div class="detail-boxes" id="bike-details"></div></fieldset>
+    <div class="field"><label for="bike-photo">Photo (optional, replaces the drawing)</label><input id="bike-photo" type="file" accept="image/*"></div>
+    <p class="error" role="alert"></p>
+    <div class="actions">
+      <button class="button" type="submit" id="bike-save">Add bicycle</button>
+      <button class="choice" type="button" id="bike-stop" hidden>Stop editing</button>
+    </div>
+  </form>
+</section>
+<section class="band">
+  <h2>People and roles</h2>
+  <p class="lead">A user books repairs and orders bicycles. An admin sells bicycles and sees this dashboard.</p>
+  <p class="message" id="people-message" role="status"></p>
+  <ul class="bookings" id="people"></ul>
+</section>
+<section class="plain">
+  <form id="create" class="stack">
+    <h2>Create an account</h2>
+    <div class="field"><label for="new-name">Name</label><input id="new-name" type="text" autocomplete="off" required minlength="2" maxlength="60"></div>
+    <div class="field"><label for="new-email">Email</label><input id="new-email" type="email" autocomplete="off" required></div>
+    <div class="field"><label for="new-password">First password (at least 8 characters)</label><input id="new-password" type="password" autocomplete="new-password" required minlength="8" maxlength="100"></div>
+    <div class="field"><label for="new-role">Role</label><select id="new-role"><option value="user">User</option><option value="admin">Admin</option></select></div>
+    <div class="field" id="key-field" hidden><label for="new-key">Admin key</label><input id="new-key" type="password" autocomplete="off" maxlength="100"></div>
+    <p class="error" role="alert"></p>
+    <button class="button" type="submit">Create account</button>
+  </form>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p class="logo">Freewheel Lane</p>
+  <p>Bicycle repairs, Tuesday to Sunday, 9 am to 7 pm.</p>
+  <p class="small">A fictional workshop, made for the Synent Technologies web development internship, Task 7. <a href="admin-login.html">Admin login</a></p>
+</footer>
+<script src="js/shop.js"></script>
+<script src="js/header.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/admin-shop.js"></script>
+</body>
+</html>

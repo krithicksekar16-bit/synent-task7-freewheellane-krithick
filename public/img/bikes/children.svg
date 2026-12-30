@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480"><title>Children’s bicycle</title><rect width="640" height="480" fill="#fbdfe6"/><path d="M0 425H640V480H0z" fill="#10265f" opacity=".08"/><g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0)"><ellipse cx="325" cy="430" rx="186" ry="9" fill="#10265f" opacity=".16" stroke="none"/>
+<path d="M213.6 356.5L257.0 359.0M212.3 364.3L253.9 376.8M213.2 362.7L244.8 392.4M207.2 367.7L231.0 404.0M209.0 367.1L214.0 410.2M201.0 367.1L196.0 410.2M202.8 367.7L179.0 404.0M196.8 362.7L165.2 392.4M197.7 364.3L156.1 376.8M196.4 356.5L153.0 359.0M196.0 358.4L156.1 341.2M200.0 351.5L165.2 325.6M198.5 352.8L179.0 314.0M205.9 350.1L196.0 307.8M204.1 350.1L214.0 307.8M211.5 352.8L231.0 314.0M210.0 351.5L244.8 325.6M214.0 358.4L253.9 341.2" stroke="#8b96aa" stroke-width="1.3" /><circle cx="205" cy="359" r="51" stroke="#cfd6e2" stroke-width="5" /><circle cx="205" cy="359" r="59" stroke="#1b2438" stroke-width="14" /><circle cx="205" cy="359" r="8" stroke="#1b2438" stroke-width="4" fill="#cfd6e2"/>
+<path d="M453.6 356.5L497.0 359.0M452.3 364.3L493.9 376.8M453.2 362.7L484.8 392.4M447.2 367.7L471.0 404.0M449.0 367.1L454.0 410.2M441.0 367.1L436.0 410.2M442.8 367.7L419.0 404.0M436.8 362.7L405.2 392.4M437.7 364.3L396.1 376.8M436.4 356.5L393.0 359.0M436.0 358.4L396.1 341.2M440.0 351.5L405.2 325.6M438.5 352.8L419.0 314.0M445.9 350.1L436.0 307.8M444.1 350.1L454.0 307.8M451.5 352.8L471.0 314.0M450.0 351.5L484.8 325.6M454.0 358.4L493.9 341.2" stroke="#8b96aa" stroke-width="1.3" /><circle cx="445" cy="359" r="51" stroke="#cfd6e2" stroke-width="5" /><circle cx="445" cy="359" r="59" stroke="#1b2438" stroke-width="14" /><circle cx="445" cy="359" r="8" stroke="#1b2438" stroke-width="4" fill="#cfd6e2"/>
+<path d="M205 359 L221 399" stroke="#8b96aa" stroke-width="6" />
+<circle cx="221" cy="401" r="21" stroke="#1b2438" stroke-width="9" fill="#cfd6e2"/>
+<path d="M131.62287410635494 374.51764787550496A75 75 0 0 1 262.36316404633664 310.6836734571732" stroke="#d6336c" stroke-width="7" />
+<path d="M375.67732160256526 330.3754255960751A75 75 0 0 1 499.87666516553656 307.87709299824996" stroke="#d6336c" stroke-width="7" />
+<path d="M205 348L305 341M205 370L305 391" stroke="#1b2438" stroke-width="3" stroke-dasharray="5 2" stroke-linecap="butt"/>
+<circle cx="205" cy="359" r="13" stroke="#8b96aa" stroke-width="5" />
+<path d="M305 366 L285 328" stroke="#8b96aa" stroke-width="7" />
+<path d="M269 326h32" stroke="#1b2438" stroke-width="8" />
+<path d="M408 280Q419.1 331.35 445 359" stroke="#d6336c" stroke-width="12" />
+<path d="M274 274 L264 232" stroke="#8b96aa" stroke-width="8" />
+<path d="M276.48 281.36 L205 359 L305 366" stroke="#d6336c" stroke-width="9" />
+<path d="M305 366L408 276M286 310L398 246" stroke="#d6336c" stroke-width="14" />
+<path d="M274 274 L305 366" stroke="#d6336c" stroke-width="14" />
+<path d="M396 234 L408 280" stroke="#d6336c" stroke-width="17" />
+<path d="M225 355L309 362" stroke="#ffd166" stroke-width="32" />
+<circle cx="305" cy="366" r="7" stroke="#cfd6e2" stroke-width="4" />
+<path d="M305 366 L325 394" stroke="#8b96aa" stroke-width="8" />
+<path d="M309 396h34" stroke="#1b2438" stroke-width="9" />
+<circle cx="305" cy="366" r="5" stroke="#1b2438" stroke-width="3" fill="#cfd6e2"/>
+<path d="M228 225Q228 216.7 247.8 219L294.6 222Q303.6 227 292.8 230L262 235Q246 243.7 231.6 237Z" fill="#7a1f42" stroke="none"/>
+<path d="M396 234 L392 192" stroke="#8b96aa" stroke-width="9" />
+<path d="M388 192l24 -5" stroke="#8b96aa" stroke-width="9" /><path d="M368 193h32" stroke="#1b2438" stroke-width="12" /><path d="M398 196l12 20" stroke="#8b96aa" stroke-width="4" />
+<path d="M368 192q-16 14 -14 34M370 192q-6 16 -4 36" stroke="#ff6a3d" stroke-width="4" /></g></svg>
