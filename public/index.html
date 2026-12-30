@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freewheel Lane: bicycle repairs</title>
+  <meta name="description" content="A neighbourhood bicycle workshop. Tap the part that is giving trouble and see what the repair costs.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">Freewheel Lane</a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" class="menu" aria-label="Main">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services and contact</a></li>
+      <li><a href="bicycles.html">Bicycles</a></li>
+    </ul>
+    <div class="account" id="account"></div>
+    <button class="theme-button theme-switch" type="button">Dark mode</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <h1>What’s wrong with your bicycle?</h1>
+  <p class="lead">Tap the part that’s giving trouble. We’ll show you the repair and the price.</p>
+  <div class="bicycle-wrap">
+    <svg class="bicycle" viewBox="0 0 640 400" role="img" aria-label="Drawing of a bicycle">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <g stroke-width="1.2" opacity=".55"><line x1="150" y1="270" x2="238.0" y2="270.0"/><line x1="150" y1="270" x2="231.3" y2="303.7"/><line x1="150" y1="270" x2="212.2" y2="332.2"/><line x1="150" y1="270" x2="183.7" y2="351.3"/><line x1="150" y1="270" x2="150.0" y2="358.0"/><line x1="150" y1="270" x2="116.3" y2="351.3"/><line x1="150" y1="270" x2="87.8" y2="332.2"/><line x1="150" y1="270" x2="68.7" y2="303.7"/><line x1="150" y1="270" x2="62.0" y2="270.0"/><line x1="150" y1="270" x2="68.7" y2="236.3"/><line x1="150" y1="270" x2="87.8" y2="207.8"/><line x1="150" y1="270" x2="116.3" y2="188.7"/><line x1="150" y1="270" x2="150.0" y2="182.0"/><line x1="150" y1="270" x2="183.7" y2="188.7"/><line x1="150" y1="270" x2="212.2" y2="207.8"/><line x1="150" y1="270" x2="231.3" y2="236.3"/><line x1="490" y1="270" x2="578.0" y2="270.0"/><line x1="490" y1="270" x2="571.3" y2="303.7"/><line x1="490" y1="270" x2="552.2" y2="332.2"/><line x1="490" y1="270" x2="523.7" y2="351.3"/><line x1="490" y1="270" x2="490.0" y2="358.0"/><line x1="490" y1="270" x2="456.3" y2="351.3"/><line x1="490" y1="270" x2="427.8" y2="332.2"/><line x1="490" y1="270" x2="408.7" y2="303.7"/><line x1="490" y1="270" x2="402.0" y2="270.0"/><line x1="490" y1="270" x2="408.7" y2="236.3"/><line x1="490" y1="270" x2="427.8" y2="207.8"/><line x1="490" y1="270" x2="456.3" y2="188.7"/><line x1="490" y1="270" x2="490.0" y2="182.0"/><line x1="490" y1="270" x2="523.7" y2="188.7"/><line x1="490" y1="270" x2="552.2" y2="207.8"/><line x1="490" y1="270" x2="571.3" y2="236.3"/></g>
+        <g stroke-width="9"><circle cx="150" cy="270" r="94"/><circle cx="490" cy="270" r="94"/></g>
+        <g class="chain" stroke-width="3"><path d="M150 256 L290 246 M150 284 L290 298"/></g>
+        <g class="frame" stroke-width="10"><path d="M150 270 L290 272 L244 128 L430 128 L290 272 M150 270 L250 146 M422 96 L440 158 Q450 220 490 270"/></g>
+        <g stroke-width="8"><path d="M244 128 L234 96 M206 94 L262 94 M422 96 L416 76 L452 70 Q478 72 470 98"/></g>
+        <g stroke-width="5"><circle cx="290" cy="272" r="27"/><path d="M290 272 L314 324 M300 326 L330 322 M290 272 L266 220 M252 222 L280 217"/><circle cx="150" cy="270" r="14"/></g>
+        <path stroke-width="4" d="M446 90 Q474 130 452 182"/>
+      </g>
+      <g class="brakes"><rect x="438" y="176" width="28" height="15" rx="4" fill="currentColor"/></g>
+    </svg>
+    <a class="spot" style="left:76.6%;top:96%" href="services.html?pick=puncture">Flat tyre</a>
+    <a class="spot" style="left:77%;top:36%" href="services.html?pick=brakes">Weak brakes</a>
+    <a class="spot" style="left:45%;top:92%" href="services.html?pick=chain">Noisy chain</a>
+    <a class="spot" style="left:19%;top:44%" href="services.html?pick=gears">Slipping gears</a>
+    <a class="spot" style="left:50%;top:14%" href="services.html#finder">Not sure</a>
+  </div>
+</section>
+
+<section class="band">
+  <h2>Three things we promise</h2>
+  <div class="columns">
+    <div><h3>Price before work</h3><p>You see the cost first. If we find something else, we ask before we touch it.</p></div>
+    <div><h3>Old parts returned</h3><p>Anything we replace goes back to you in a bag, so you can see why it had to go.</p></div>
+    <div><h3>Watch and learn</h3><p>There’s a stool by the stand. Sit down and we’ll explain the repair as we go.</p></div>
+  </div>
+</section>
+
+<section class="plain">
+  <h2>Know what you need?</h2>
+  <p>Add up the jobs on the services page, then carry them into your booking.</p>
+  <a class="button" href="services.html">See services and prices</a>
+</section>
+
+<section class="band">
+  <h2>Looking for a bicycle?</h2>
+  <p class="lead">We sell them too. Collect yours from the workshop or have it delivered.</p>
+  <p class="actions"><a class="button" href="bicycles.html">See bicycles for sale</a></p>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p class="logo">Freewheel Lane</p>
+  <p>Bicycle repairs, Tuesday to Sunday, 9 am to 7 pm.</p>
+  <p class="small">A fictional workshop, made for the Synent Technologies web development internship, Task 7. <a href="admin-login.html">Admin login</a></p>
+</footer>
+<script src="js/shop.js"></script>
+<script src="js/header.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
