@@ -1,0 +1,8 @@
+{
+  "name": "synent-task7-freewheellane",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Bicycle workshop website with customer and admin logins",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
